@@ -1,0 +1,2 @@
+../Drivers/Modules/led.c:10:6:led_init	4	static
+../Drivers/Modules/led.c:41:6:button_init	4	static
